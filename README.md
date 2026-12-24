@@ -12,4 +12,4 @@
 
 | 时间 (UTC) | 来源 | 去向 | 方式 | 结果 |
 |---|---|---|---|---|
-| 2026-12-24T18:34:40Z | huiawa/pummel-party-16- issue #1 | huiawa/core issue #1 | GitHub \	ransferIssue\ 原生迁移 | 成功，正文/标题/作者/创建时间原样保留；源仓库 issues 已清零 |
+| 2026-12-24T18:34:40Z | huiawa/pummel-party-16- issue #1 | huiawa/core issue #1 | GitHub GraphQL transferIssue 原生迁移 | 成功：正文/标题/作者/创建时间原样保留 |
